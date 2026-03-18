@@ -1,0 +1,84 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    display: flex;
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    background-color: dodgerblue;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 10px black;
+}
+
+#dashboard{
+    position: relative;
+    width: 100%;
+    color: black;
+    text-decoration: none;
+    font-size: 20px
+}
+
+#dashboard:hover{
+    color:dodgerblue;
+    border-color:dodgerblue;
+    background: black;
+    box-shadow: 0 0 10px dodgerblue, 0 0 40px dodgerblue, 0 0 100px dodgerblue;
+    transition-delay: 0.04s;
+}
+
+#users{
+    position: relative;
+    width: 100%;
+    color: black;
+    text-decoration: none;
+    font-size: 20px
+}
+
+#users:hover{
+    color:dodgerblue;
+    border-color:dodgerblue;
+    background: black;
+    box-shadow: 0 0 10px dodgerblue, 0 0 40px dodgerblue, 0 0 100px dodgerblue;
+    transition-delay: 0.04s;
+}
+
+#logout{
+    position: relative;
+    width: 100%;
+    color: black;
+    text-decoration: none;
+    font-size: 20px
+}
+
+#logout:hover{
+    color:dodgerblue;
+    border-color:dodgerblue;
+    background: black;
+    box-shadow: 0 0 10px dodgerblue, 0 0 40px dodgerblue, 0 0 100px dodgerblue;
+    transition-delay: 0.04s;
+}
+
+.content{
+    display: flex;
+    position: absolute;
+    top: 70px;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+}
+
+img{
+    position: relative;
+    top: 100px;
+    width: 400px;
+    height: 700px;
+}

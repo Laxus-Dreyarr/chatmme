@@ -1,0 +1,423 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+.header{
+    display: flex;
+    position: absolute;
+    width: 100%;
+    height: 68px;
+    background-color: dodgerblue;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+#dashboard{
+    position: relative;
+    width: 100%;
+    color: black;
+    text-decoration: none;
+    font-size: 20px
+}
+
+#dashboard:hover{
+    color:dodgerblue;
+    border-color:dodgerblue;
+    background: black;
+    box-shadow: 0 0 10px dodgerblue, 0 0 40px dodgerblue, 0 0 100px dodgerblue;
+    transition-delay: 0.04s;
+}
+
+#users{
+    position: relative;
+    width: 100%;
+    color: black;
+    text-decoration: none;
+    font-size: 20px
+}
+
+#users:hover{
+    color:dodgerblue;
+    border-color:dodgerblue;
+    background: black;
+    box-shadow: 0 0 10px dodgerblue, 0 0 40px dodgerblue, 0 0 100px dodgerblue;
+    transition-delay: 0.04s;
+}
+
+#logout{
+    position: relative;
+    width: 100%;
+    color: black;
+    text-decoration: none;
+    font-size: 20px
+}
+
+#logout:hover{
+    color:dodgerblue;
+    border-color:dodgerblue;
+    background: black;
+    box-shadow: 0 0 10px dodgerblue, 0 0 40px dodgerblue, 0 0 100px dodgerblue;
+    transition-delay: 0.04s;
+}
+
+
+.info{
+    display: flex;
+    position: absolute;
+    top: 70px;
+    width: 100%;
+    height: 100px;
+    color: white;
+}
+
+#profile{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border-radius: 100px;
+    margin-left: 5px;
+    object-fit: cover;
+    border-style: solid;
+    border-width: 2.5px;
+    border-color: white;
+    cursor: pointer;
+}
+
+.info h2{
+    position: relative;
+    margin-top: 2.5%;
+    margin-left: 1.5%;
+}
+
+.info h5{
+    position: absolute;
+    margin-top: 5%;
+    margin-left: 10%;
+}
+
+
+/*  */
+.body{
+    display: flex;
+    position: relative;
+    top: 170px;
+    min-height: 100px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card{
+    display: flex;
+    position: absolute;
+    bottom: 30px;
+    min-height: 56px;
+    width: 90%;
+    margin-top: 50px;
+    color: white;
+    justify-content: center;
+    
+}
+
+#p{
+    position: absolute;
+    margin-left: 50%;
+}
+
+
+.imgBox{
+    display: flex;
+    position: absolute;
+    width: 100%;
+    height: 100px;
+}
+
+.imgBox img{
+    position: relative;
+    width: 50px;
+    height: 50px;
+    margin-left: 1px;
+    border-radius: 100px;
+    object-fit: cover;
+    border-style: solid;
+    border-width: 0.6px;
+    border-color: black;
+}
+
+
+#h4{
+    position: absolute;
+    margin-left: 60px;
+    letter-spacing: 1.5px;
+}
+
+.imgBox h5{
+    position: absolute;
+    top: 20px;
+    margin-left: 60px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+
+
+/*THIS IS FOR THE OWNER OR YOU*/
+/*  */
+.body_you{
+    display: flex;
+    position: relative;
+    top: 170px;
+    min-height: 100px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card_you{
+    display: flex;
+    position: absolute;
+    bottom: 30px;
+    min-height: 56px;
+    width: 90%;
+    margin-top: 50px;
+    color: white;
+    justify-content: center;
+    
+}
+
+#p_you{
+    position: absolute;
+    margin-right: 50%;
+}
+
+
+.imgBox_you{
+    display: flex;
+    position: absolute;
+    width: 100%;
+    height: 100px;
+}
+
+.imgBox_you img{
+    position: relative;
+    width: 50px;
+    height: 50px;
+    margin-left: 80%;
+    border-radius: 100px;
+    object-fit: cover;
+    border-style: solid;
+    border-width: 0.6px;
+    border-color: black;
+}
+
+
+#h4_you{
+    position: absolute;
+    margin-left: 86%;
+    letter-spacing: 1.5px;
+}
+
+.imgBox_you h5{
+    position: absolute;
+    top: 20px;
+    margin-left: 86%;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+
+/*--------*/
+/*  */
+.body2{
+    display: flex;
+    position: relative;
+    background-color: deepskyblue;
+    top: 136px;
+    min-height: 60px;
+    width: 45%;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.body2:hover{
+    color:dodgerblue;
+    border-color:red;
+    background: black;
+    box-shadow: 0 0 10px red, 0 0 40px red, 0 0 100px red;
+    transition-delay: 0.04s;
+}
+
+
+.body2_you{
+    display: flex;
+    position: relative;
+    background-color: skyblue;
+    top: 136px;
+    min-height: 60px;
+    margin-left: 54.5%;
+    width: 45%;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.body2_you:hover{
+    color:dodgerblue;
+    border-color:orangered;
+    background: black;
+    box-shadow: 0 0 10px orangered, 0 0 40px orangered, 0 0 100px orangered;
+    transition-delay: 0.04s;
+}
+
+/*  */
+.textBox{
+    display: flex;
+    position: relative;
+    top: 160px;
+    min-height: 100px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+#message{
+    position: relative;
+    width: 60%;
+    height: 90px;
+    background-color: black;
+    border-style: solid;
+    border-radius: 5px;
+    border-width: 2px;
+    border-color: white;
+    color: white;
+    cursor: text;
+}
+
+
+#message:hover{
+    color:dodgerblue;
+    border-color:dodgerblue;
+    background: black;
+    box-shadow: 0 0 10px dodgerblue, 0 0 40px dodgerblue, 0 0 100px dodgerblue;
+    transition-delay: 0.04s;
+}
+
+#send{
+    position: relative;
+    width: 100px;
+    height: 36px;
+    margin-left: 4.5px;
+    background-color: black;
+    border-radius: 100px;
+    border-style: solid;
+    border-width: 2.5px;
+    border-color: white;
+    color: white;
+    cursor: pointer;
+}
+
+
+#send:hover{
+    color:dodgerblue;
+    border-color:dodgerblue;
+    background: black;
+    box-shadow: 0 0 10px dodgerblue, 0 0 40px dodgerblue, 0 0 100px dodgerblue;
+    transition-delay: 0.04s;
+}
+
+
+
+@media (max-width: 991px){/*START 991PX*/
+
+.info h5{
+    margin-top: 10%;
+    margin-left: 25%;
+}
+
+
+.imgBox_you img{
+    margin-left: 60%;
+}
+
+
+#h4_you{
+    margin-left: 76%;
+}
+
+.imgBox_you h5{
+    top: 20px;
+    margin-left: 76%;
+}
+
+
+
+}/*END 991PX*/
+
+
+@media (max-width: 480px){/*START 480PX*/
+
+.info h5{
+    margin-left: 28%;
+}
+
+
+#message{
+    height: 50px;
+}
+
+
+.body2{
+    width: 60%;
+}
+
+
+.body2_you{
+    width: 60%;
+    margin-left: 135px;
+}
+
+#h4_you{
+    margin-left: 150px;
+    top: 20px;
+}
+
+.imgBox_you h5{
+    display: none;
+}
+
+
+
+
+.header{
+    height: 60px;
+}
+
+#dashboard{
+    font-size: 15px
+}
+
+#users{
+    font-size: 15px
+}
+
+#logout{
+    font-size: 15px
+}
+
+
+
+}/*END 480PX*/
+
